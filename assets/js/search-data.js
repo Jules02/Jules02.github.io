@@ -50,7 +50,7 @@ ninja.data = [{
         },
       },{id: "projects-hack-the-world-s",
           title: 'Hack the World(s)',
-          description: "Learning the latent dynamics of physical fields with V-JEPA — 1st place out of 25 teams",
+          description: "Learning the latent dynamics of physical fields with V-JEPA",
           section: "Projects",handler: () => {
               window.location.href = "/projects/hack-the-worlds/";
             },},{id: "projects-learning-graph-invariants-with-pqcs",
@@ -73,11 +73,21 @@ ninja.data = [{
           description: "Parcours Recherche at Centre INRIA de Nancy, on measurement-based quantum computing and the ZX-calculus",
           section: "Projects",handler: () => {
               window.location.href = "/projects/mbqc-zx-calculus/";
+            },},{id: "projects-pushquantum-hackathon",
+          title: 'PushQuantum Hackathon',
+          description: "Scaling multi-period portfolio optimisation to 36,165 binary variables",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/pushquantum-hackathon/";
             },},{id: "projects-quantum-gan-for-bars-and-stripes",
           title: 'Quantum GAN for Bars-and-Stripes',
           description: "Final project for the Quantum Computation and Quantum Programming course (Leiden, Q2 2025–26)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/qgan/";
+            },},{id: "projects-quantum-defense-hackathon",
+          title: 'Quantum Defense Hackathon',
+          description: "Sizing post-quantum key exchange for narrow military links",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/quomms-quantum-defense/";
             },},{id: "projects-svm-based-face-detection",
           title: 'SVM-Based Face Detection',
           description: "TIPE research project at Lycée Saint-Louis, on support vector machines for face detection",
