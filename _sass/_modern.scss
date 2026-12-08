@@ -148,6 +148,16 @@ kbd {
   letter-spacing: -0.03em;
 }
 
+// Optional second line under a project title (front matter `subtitle`):
+// team name and result, read before the one-line summary in `description`.
+.post-subtitle {
+  font-family: $font-mono;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--global-text-color);
+  margin-bottom: 0.25rem;
+}
+
 .post-description,
 .post-header .desc,
 .post-meta {
@@ -332,6 +342,15 @@ kbd {
 .projects .card .card-title {
   font-size: 1.15rem;
   margin-bottom: 0.5rem;
+}
+
+.projects .card .card-subtitle {
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+  font-family: $font-mono;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--global-text-color);
 }
 
 .projects .card .card-text {
