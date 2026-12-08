@@ -114,6 +114,30 @@
   ],
   "projects": [
     {
+      "name": "AID & Adopt AI Quantum Defense Hackathon — Finalist",
+      "url": "https://hackathons-artefactadoptai.agorize.com/en/challenges/hackathon-quantique-defense",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "summary": "Post-quantum key exchange for narrow military links, at the Grand Palais, Paris",
+      "highlights": [
+        "Finalist in the French Air and Space Force challenge",
+        "Built Quomms, a platform comparing post-quantum handshakes link by link on cost and security",
+        "Simulated Grover-assisted lattice attacks and estimated their hardware cost with Alice & Bob's resource estimator"
+      ]
+    },
+    {
+      "name": "PushQuantum Hackathon — Qoro Quantum challenge winner",
+      "url": "https://www.pushquantum.tech/hackathon",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-01",
+      "summary": "Multi-period portfolio optimisation by problem partitioning, in Munich",
+      "highlights": [
+        "Won 1st place out of 7 teams in the Qoro Quantum challenge",
+        "Matched or beat the best-known value on 127 of 128 QOBLIB instances, and proved all 64 smallest instances optimal",
+        "Scaled to 36,165 binary variables, with warm-started QAOA on up to 1,200 simulated qubits and 150 qubits on Qoro's cloud"
+      ]
+    },
+    {
       "name": "Hack the World(s) — Hackathon winner",
       "url": "https://hacktheworlds.fr/",
       "startDate": "2026-06-01",
@@ -161,6 +185,20 @@
     }
   ],
   "awards": [
+    {
+      "title": "Finalist, AID & Adopt AI Quantum Defense Hackathon",
+      "date": "2026-12",
+      "awarder": "French Air and Space Force challenge",
+      "url": "https://hackathons-artefactadoptai.agorize.com/en/challenges/hackathon-quantique-defense",
+      "summary": ""
+    },
+    {
+      "title": "1st place, PushQuantum Hackathon",
+      "date": "2026-11",
+      "awarder": "Qoro Quantum challenge",
+      "url": "https://www.pushquantum.tech/hackathon",
+      "summary": "First out of 7 teams."
+    },
     {
       "title": "1st place, Hack the World(s)",
       "date": "2026-06",
