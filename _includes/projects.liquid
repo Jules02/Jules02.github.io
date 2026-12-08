@@ -12,6 +12,7 @@
         %}
       {% endif %}
       <div class="card-body">
+        {% include award_badge.liquid award=project.award %}
         <h2 class="card-title">{{ project.title }}</h2>
         {% if project.subtitle %}
           <p class="card-subtitle">{{ project.subtitle }}</p>

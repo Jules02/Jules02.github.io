@@ -1,7 +1,10 @@
 ---
 layout: page
 title: Hack the World(s)
-subtitle: Team JEPAdormi · 1st place out of 25 teams
+subtitle: Team JEPAdormi
+award:
+  label: 1st place · 25 teams
+  tier: winner
 description: Learning the latent dynamics of physical fields with V-JEPA
 importance: 1
 category: competitions

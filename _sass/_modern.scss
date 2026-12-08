@@ -357,6 +357,52 @@ kbd {
   font-size: 0.9rem;
 }
 
+// Competition result badge (_includes/award_badge.liquid): the site's only
+// colour accent, gold for a win, neutral zinc for a finalist place.
+:root {
+  --award-winner-bg: #fef3c7;
+  --award-winner-text: #92400e;
+  --award-winner-edge: #fcd34d;
+}
+
+html[data-theme="dark"] {
+  --award-winner-bg: rgba(251, 191, 36, 0.12);
+  --award-winner-text: #fcd34d;
+  --award-winner-edge: rgba(251, 191, 36, 0.35);
+}
+
+.award-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.6rem;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--edge-color);
+  border-radius: 999px;
+  background: var(--global-code-bg-color);
+  color: var(--global-text-color);
+  font-family: $font-mono;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+
+  i {
+    font-size: 0.8em;
+  }
+}
+
+.award-badge--winner {
+  border-color: var(--award-winner-edge);
+  background: var(--award-winner-bg);
+  color: var(--award-winner-text);
+}
+
+// On project pages the badge sits above the title
+.post-header .award-badge {
+  margin-bottom: 0.75rem;
+}
+
 // Blog index (_pages/blog.md): hairline-separated rows, mono meta, tag pills
 
 .blog-filters,

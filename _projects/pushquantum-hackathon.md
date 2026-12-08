@@ -1,7 +1,10 @@
 ---
 layout: page
 title: PushQuantum Hackathon
-subtitle: Team Divide & ConQuer · 1st place, Qoro Quantum challenge
+subtitle: Team Divide & ConQuer · Qoro Quantum challenge
+award:
+  label: 1st place · 7 teams
+  tier: winner
 description: Scaling multi-period portfolio optimisation to 36,165 binary variables
 importance: 1
 category: competitions

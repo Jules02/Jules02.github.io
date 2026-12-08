@@ -1,7 +1,10 @@
 ---
 layout: page
 title: Quantum Defense Hackathon
-subtitle: Team Quomms · Finalist, French Air and Space Force challenge
+subtitle: Team Quomms · French Air and Space Force challenge
+award:
+  label: Finalist
+  tier: finalist
 description: Sizing post-quantum key exchange for narrow military links
 importance: 1
 category: competitions

@@ -1,0 +1,13 @@
+{% comment %}
+  Result badge for competition projects. Front matter:
+    award:
+      label: 1st place      # text shown in the badge
+      tier: winner          # winner (gold, trophy) or finalist (neutral, medal)
+{% endcomment %}
+{% if include.award %}
+  {% assign tier = include.award.tier | default: 'finalist' %}
+  <span class="award-badge award-badge--{{ tier }}">
+    <i class="fa-solid {% if tier == 'winner' %}fa-trophy{% else %}fa-medal{% endif %}" aria-hidden="true"></i>
+    {{ include.award.label }}
+  </span>
+{% endif %}
