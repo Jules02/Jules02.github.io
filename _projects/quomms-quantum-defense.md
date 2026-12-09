@@ -8,6 +8,7 @@ award:
 description: Sizing post-quantum key exchange for narrow military links
 importance: 1
 category: competitions
+github: https://github.com/VascoPires04/adoptai-quomms
 ---
 
 **December 2026 · [AID & Adopt AI Quantum Defense Hackathon](https://hackathons-artefactadoptai.agorize.com/en/challenges/hackathon-quantique-defense), Grand Palais, Paris · French Air and Space Force challenge**
